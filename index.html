@@ -1,0 +1,537 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#142c23">
+
+    <title>Take Your Seat.</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #142c23;
+            color: #eee7d6;
+            font-family: Arial, sans-serif;
+        }
+
+        main {
+            min-height: 100svh;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            max-width: 1600px;
+            margin: auto;
+            padding: clamp(24px, 5vw, 80px);
+            gap: 5vw;
+            align-items: center;
+        }
+
+        .copy {
+            position: relative;
+            z-index: 1;
+        }
+
+        .eyebrow {
+            font-size: 11px;
+            letter-spacing: .25em;
+            font-weight: 700;
+            margin: 0 0 35px;
+        }
+
+        h1 {
+            font-family: Georgia, serif;
+            font-weight: 400;
+            font-size: clamp(70px, 9vw, 155px);
+            letter-spacing: -.075em;
+            line-height: .82;
+            margin: 0 0 32px;
+        }
+
+        h1 em {
+            font-weight: 400;
+        }
+
+        p.desc {
+            font-size: clamp(17px, 1.5vw, 23px);
+            line-height: 1.5;
+            max-width: 440px;
+            color: #d2d6c7;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            margin: 34px 0;
+            list-style: none;
+            padding: 0;
+            border-top: 1px solid #788577;
+        }
+
+        .features li {
+            padding: 15px 8px 15px 0;
+            border-bottom: 1px solid #788577;
+            font-size: 13px;
+            line-height: 1.4;
+        }
+
+        .cta {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 440px;
+            background: #eee7d6;
+            color: #142c23;
+            padding: 22px 25px;
+            text-decoration: none;
+            font-size: 13px;
+            letter-spacing: .13em;
+            font-weight: 700;
+            transition: background .2s;
+        }
+
+        .cta:hover {
+            background: #fff8e8;
+        }
+
+        .cta:focus-visible {
+            outline: 3px solid #fff;
+            outline-offset: 5px;
+        }
+
+        .art {
+            min-width: 0;
+            position: relative;
+            aspect-ratio: 4 / 5;
+            background: #1c392e;
+            overflow: hidden;
+            border: 1px solid #637568;
+        }
+
+        .art svg {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+
+        /* Mobile adaptation */
+
+        @media (max-width: 760px) {
+            main {
+                grid-template-columns: 1fr;
+                gap: 28px;
+                padding: 32px 24px;
+            }
+
+            .eyebrow {
+                margin-bottom: 24px;
+            }
+
+            h1 {
+                font-size: clamp(70px, 15vw, 110px);
+                margin-bottom: 24px;
+            }
+
+            .art {
+                aspect-ratio: 5 / 3;
+                grid-row: 2;
+            }
+
+            .features {
+                margin: 24px 0;
+            }
+
+            .cta {
+                max-width: none;
+            }
+
+            .art svg {
+                object-fit: cover;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                transition: none !important;
+            }
+        }
+    </style>
+
+    <!-- Meta Pixel Code -->
+
+    <script>
+        !function(f,b,e,v,n,t,s) {
+            if(f.fbq)return;
+            n=f.fbq=function(){
+                n.callMethod
+                ? n.callMethod.apply(n,arguments)
+                : n.queue.push(arguments)
+            };
+
+            if(!f._fbq)f._fbq=n;
+
+            n.push=n;
+            n.loaded=!0;
+            n.version='2.0';
+            n.queue=[];
+
+            t=b.createElement(e);
+            t.async=!0;
+            t.src=v;
+
+            s=b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t,s)
+        }(
+            window,
+            document,
+            'script',
+            'https://connect.facebook.net/en_US/fbevents.js'
+        );
+
+        fbq('init', '4283537398611209');
+        fbq('track', 'PageView');
+    </script>
+
+    <!-- End Meta Pixel Code -->
+
+</head>
+
+<body>
+
+    <main>
+
+        <!-- Main content -->
+
+        <section class="copy">
+
+            <p class="eyebrow">
+                POKER. DONE RIGHT.
+            </p>
+
+            <h1>
+                Take Your<br>
+                <em>Seat.</em>
+            </h1>
+
+            <p class="desc">
+                Good poker starts with the right table.
+                Find yours.
+            </p>
+
+            <ul class="features">
+                <li>Action Around the Clock</li>
+                <li>Exclusive Tables</li>
+                <li>Real Poker Community</li>
+                <li>Personal Support</li>
+            </ul>
+
+            <a
+                class="cta"
+                href="https://t.me/+BB4gqVJOpAU1Yjcy"
+                onclick="if(window.fbq)fbq('trackCustom','JoinClubClick');"
+            >
+                JOIN THE CLUB
+                <span aria-hidden="true">↗</span>
+            </a>
+
+        </section>
+
+        <!-- Poker artwork -->
+
+        <div class="art" aria-hidden="true">
+
+            <svg
+                viewBox="0 0 600 750"
+                preserveAspectRatio="xMidYMid slice"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+
+                <defs>
+
+                    <!-- Felt texture -->
+
+                    <pattern
+                        id="felt"
+                        width="5"
+                        height="5"
+                        patternUnits="userSpaceOnUse"
+                    >
+                        <path
+                            d="M0 0L5 5M5 0L0 5"
+                            stroke="#b0c0a0"
+                            stroke-opacity=".07"
+                            stroke-width=".6"
+                        />
+                    </pattern>
+
+                    <!-- Shadows -->
+
+                    <filter
+                        id="shadow"
+                        x="-50%"
+                        y="-50%"
+                        width="200%"
+                        height="200%"
+                    >
+                        <feDropShadow
+                            dx="8"
+                            dy="14"
+                            stdDeviation="12"
+                            flood-opacity=".4"
+                        />
+                    </filter>
+
+                    <!-- Poker chip -->
+
+                    <g id="chip">
+
+                        <circle
+                            r="57"
+                            fill="#883e36"
+                            stroke="#d9cbb0"
+                            stroke-width="3"
+                        />
+
+                        <circle
+                            r="47"
+                            fill="none"
+                            stroke="#e6d8bc"
+                            stroke-width="10"
+                            stroke-dasharray="15 22"
+                        />
+
+                        <circle
+                            r="34"
+                            fill="none"
+                            stroke="#d9cbb0"
+                            stroke-width="1.5"
+                        />
+
+                        <circle
+                            r="28"
+                            fill="none"
+                            stroke="#d9cbb0"
+                            stroke-width="1"
+                        />
+
+                    </g>
+
+                </defs>
+
+                <!-- Table background -->
+
+                <rect
+                    width="600"
+                    height="750"
+                    fill="#1c392e"
+                />
+
+                <rect
+                    width="600"
+                    height="750"
+                    fill="url(#felt)"
+                />
+
+                <!-- Table outlines -->
+
+                <ellipse
+                    cx="300"
+                    cy="375"
+                    rx="265"
+                    ry="340"
+                    fill="none"
+                    stroke="#a7a78b"
+                    stroke-width="1"
+                    opacity=".45"
+                />
+
+                <ellipse
+                    cx="300"
+                    cy="375"
+                    rx="250"
+                    ry="325"
+                    fill="none"
+                    stroke="#a7a78b"
+                    stroke-width="1"
+                    opacity=".25"
+                />
+
+                <!-- Ace of hearts -->
+
+                <g
+                    transform="translate(115 190) rotate(-17 110 160)"
+                    filter="url(#shadow)"
+                >
+
+                    <rect
+                        width="220"
+                        height="320"
+                        rx="9"
+                        fill="#e9e0ca"
+                    />
+
+                    <rect
+                        x="9"
+                        y="9"
+                        width="202"
+                        height="302"
+                        rx="5"
+                        fill="none"
+                        stroke="#a9a18d"
+                    />
+
+                    <g
+                        fill="#963d35"
+                        font-family="Georgia"
+                    >
+
+                        <text
+                            x="19"
+                            y="48"
+                            font-size="39"
+                        >A</text>
+
+                        <text
+                            x="18"
+                            y="76"
+                            font-size="30"
+                        >♥</text>
+
+                        <text
+                            x="110"
+                            y="208"
+                            text-anchor="middle"
+                            font-size="135"
+                        >♥</text>
+
+                        <g transform="rotate(180 110 160)">
+
+                            <text
+                                x="19"
+                                y="48"
+                                font-size="39"
+                            >A</text>
+
+                            <text
+                                x="18"
+                                y="76"
+                                font-size="30"
+                            >♥</text>
+
+                        </g>
+
+                    </g>
+
+                </g>
+
+                <!-- Ace of spades -->
+
+                <g
+                    transform="translate(270 218) rotate(14 110 160)"
+                    filter="url(#shadow)"
+                >
+
+                    <rect
+                        width="220"
+                        height="320"
+                        rx="9"
+                        fill="#f2e9d5"
+                    />
+
+                    <rect
+                        x="9"
+                        y="9"
+                        width="202"
+                        height="302"
+                        rx="5"
+                        fill="none"
+                        stroke="#a9a18d"
+                    />
+
+                    <g
+                        fill="#172820"
+                        font-family="Georgia"
+                    >
+
+                        <text
+                            x="19"
+                            y="48"
+                            font-size="39"
+                        >A</text>
+
+                        <text
+                            x="18"
+                            y="76"
+                            font-size="30"
+                        >♠</text>
+
+                        <text
+                            x="110"
+                            y="208"
+                            text-anchor="middle"
+                            font-size="135"
+                        >♠</text>
+
+                        <g transform="rotate(180 110 160)">
+
+                            <text
+                                x="19"
+                                y="48"
+                                font-size="39"
+                            >A</text>
+
+                            <text
+                                x="18"
+                                y="76"
+                                font-size="30"
+                            >♠</text>
+
+                        </g>
+
+                    </g>
+
+                </g>
+
+                <!-- Poker chips -->
+
+                <g filter="url(#shadow)">
+
+                    <use
+                        href="#chip"
+                        x="130"
+                        y="565"
+                    />
+
+                    <use
+                        href="#chip"
+                        x="150"
+                        y="545"
+                    />
+
+                    <use
+                        href="#chip"
+                        x="172"
+                        y="525"
+                    />
+
+                    <use
+                        href="#chip"
+                        x="460"
+                        y="120"
+                        transform="rotate(12 460 120)"
+                    />
+
+                </g>
+
+            </svg>
+
+        </div>
+
+    </main>
+
+</body>
+</html>
